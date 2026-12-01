@@ -1,5 +1,7 @@
 # Guia de MPPT24 AGI Absoluta
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Chat local validado.
 
 Calculadora, conversões e respostas por temas.
